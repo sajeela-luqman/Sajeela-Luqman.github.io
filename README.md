@@ -1,6 +1,6 @@
 Welcome to my personal portfolio website!
 This site showcases my work, skills, and experiences in design and development.<br/>
-<a href="https://sajeela-luqman.github.io//" target="Green">
+<a href="https://https://sajeela-luqman.github.io/portfolio///" target="Green">
 Visit My Portfolio
 </a>
 This portfolio was created to:
